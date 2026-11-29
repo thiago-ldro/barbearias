@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --fundo: #f6f3ed;
+  --superficie: #fdfbf6;
+  --rebaixo: #eee9dd;
+  --tinta: #22211d;
+  --tinta-2: #514b41;
+  --tinta-3: #6c6256;
+  --linha: #dcd4c5;
+  --linha-forte: #857864;
+  --acao: #aa3a23;
+  --acao-hover: #8f2f1b;
+  --acao-texto: #fffaf1;
+  --acao-suave: #f5e4d9;
+  --foco: #aa3a23;
+  --ok: #365642;
+  --ok-suave: #e6ede1;
+  --alerta: #755519;
+  --alerta-suave: #f4e7c9;
+  --erro: #963521;
+  --erro-suave: #f5e1da;
+  --info: #4e5c5f;
+  --info-suave: #e9edeb;
+  --cartaz: #252721;
+  --cartaz-tinta: #fdf6e8;
+  --cartaz-meta: #d1c9b7;
+  --cartaz-marca: #edab8d;
+  --cartaz-trama: #656252;
+  --mascara: #22211d99;
+
+  --font-text: "DM Sans Variable", sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+  --tipo-rotulo: .75rem;
+  --tipo-corpo: 1rem;
+  --tipo-lead: 1.25rem;
+  --tipo-subtitulo: 1.5625rem;
+  --tipo-secao: 1.953125rem;
+  --tipo-destaque: 2.44140625rem;
+  --tipo-titulo: 3.0517578125rem;
+  --tipo-cartaz: 3.814697265625rem;
+  --tipo-pagina: 4.76837158203125rem;
+  --toque: 2.75rem;
+  --acao-altura: 3rem;
+  --raio-campo: .25rem;
+  --raio-painel: .5rem;
+  --raio-pilula: 99rem;
+  --lateral: 13.5rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --fundo: #22231f;
+  --superficie: #2a2b25;
+  --rebaixo: #1b1c18;
+  --tinta: #f7eddb;
+  --tinta-2: #d3c7b4;
+  --tinta-3: #b6ac9c;
+  --linha: #48463b;
+  --linha-forte: #a39884;
+  --acao: #f1a486;
+  --acao-hover: #ffc3a8;
+  --acao-texto: #30190f;
+  --acao-suave: #473029;
+  --foco: #f1a486;
+  --ok: #bbd4b6;
+  --ok-suave: #354537;
+  --alerta: #f3d29a;
+  --alerta-suave: #47391f;
+  --erro: #ffb3a4;
+  --erro-suave: #542f28;
+  --info: #d2dbd8;
+  --info-suave: #35413d;
+  --cartaz: #151613;
+  --cartaz-trama: #504d42;
+  --mascara: #10110dbb;
+}
